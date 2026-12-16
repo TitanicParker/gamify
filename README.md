@@ -85,7 +85,7 @@ For riddles, keep the clue separate from the answer and explanation so the clue 
 
 ## 4. Collection upload conventions
 
-The following six Markdown manuscripts are now present in the repository root and linked directly from the learning hub. Keep the filenames unchanged when revising them. The Markdown links open GitHub's rendered manuscript view. All six are editorial drafts; the cartoon manuscript contains illustration briefs, captions and provisional alt text rather than finished artwork.
+The following six Markdown manuscripts are now present in the repository root and linked directly from the learning hub. Keep the filenames unchanged when revising them. The landing page and recognition game open the in-site collection reader, which uses the expression registry and supports previous/next navigation, a 54-cell jump grid, transformation and mode order, and switching collections without losing the cell. The Markdown manuscripts remain the editable source files; regenerate the expression registry after revising them. All six are editorial drafts; the cartoon manuscript contains illustration briefs, captions and provisional alt text rather than finished artwork.
 
 | Filename | Collection |
 | --- | --- |
