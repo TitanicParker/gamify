@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#103e32">
+<title>Fiche Ceathar · Learning the 54</title>
+<style>
+:root{color-scheme:light;--green:#103e32;--ink:#19352c;--muted:#52675c;--gold:#ab8a46;--paper:#f5f7f3;--line:#d6e0d8}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.6 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+header{background:var(--green);color:white;padding:clamp(34px,7vw,80px) max(5vw,20px)}
+header .wrap,main,footer{max-width:1000px;margin:auto}
+header h1{font:normal clamp(38px,7vw,68px)/1.08 Georgia,serif;margin:0 0 16px}
+header p{max-width:580px;margin:0;color:#dce7dc;font-size:clamp(16px,2.4vw,20px)}
+main{padding:clamp(24px,5vw,48px) max(3vw,16px)}
+h2{font:normal 30px Georgia,serif;margin:0 0 18px}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
+.feature{display:grid;grid-template-columns:1fr minmax(220px,.65fr);gap:30px;align-items:center;border:1px solid var(--line);border-radius:16px;padding:clamp(22px,5vw,38px);background:white}
+.feature h2,.card h2{margin-bottom:10px}
+p{margin:0 0 18px;color:var(--muted)}
+.action{display:inline-flex;align-items:center;gap:12px;background:var(--green);color:white;padding:10px 18px;border-radius:7px;font-weight:650}
+.action:hover{background:#1b5545}
+.matrix{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
+.matrix span{background:#e8efe7;color:var(--green);font-size:clamp(10px,1.6vw,14px);font-weight:600;min-height:44px;display:grid;place-items:center;text-align:center;padding:5px 2px;border-radius:5px;overflow-wrap:anywhere}
+.matrix span:nth-child(n+4):nth-child(-n+6){background:#d6e5dc}
+.matrix span:nth-child(n+7){background:#c3d8cd}
+.references{margin-top:38px}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{display:flex;flex-direction:column;align-items:flex-start;border:1px solid var(--line);border-radius:12px;padding:24px;background:#fff;transition:border-color .15s,background .15s}
+.card:hover{border-color:var(--gold);background:#fcfdfb}
+.card h3{margin:0 0 8px;font-size:21px}
+.card p{flex:1}
+.link{font-weight:650;color:#174d3d}
+footer{padding:0 max(3vw,16px) 32px;color:var(--muted);font-size:13px;border-top:1px solid var(--line);padding-top:18px}
+@media(max-width:620px){.feature,.cards{grid-template-columns:1fr}.feature{gap:20px}.matrix span{font-size:13px}.card{padding:20px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><h1>Learning the 54</h1><p>Fiche Ceathar · Explore the nine modes, practise reconstruction and recognise the 54 invariant cells.</p></div></header>
+<main>
+<section class="feature" aria-labelledby="learn-title">
+<div><h2 id="learn-title">Learning the Nine</h2><p>Explore the shared 3 × 3 architecture, compare the six manifestations of each mode and practise recovering their positions.</p><a class="action" href="./fiche-ceathar-learning-the-nine.html">Start learning <span aria-hidden="true">→</span></a></div>
+<div class="matrix" aria-label="The nine modes in their canonical order">
+<span>Anchor</span><span>Pivot</span><span>Actuation</span>
+<span>Configuration</span><span>Nexus</span><span>Deployment</span>
+<span>Independence</span><span>Regrounding</span><span>Displacement</span>
+</div>
+</section>
+<section class="references" aria-labelledby="references-title">
+<h2 id="references-title">Reference tables</h2>
+<div class="cards">
+<a class="card" href="./fiche-ceathar-54-cells.html"><h3>The 54 invariant cells</h3><p>Browse all 54 canonical entries in numerical order, organised by transformation family.</p><span class="link">View all cells <span aria-hidden="true">→</span></span></a>
+<a class="card" href="./fiche-ceathar-nine-modes.html"><h3>The Nine Modes</h3><p>Compare the six transformations within each of the nine recurring modes.</p><span class="link">View by mode <span aria-hidden="true">→</span></span></a>
+</div>
+</section>
+</main>
+<footer>Fiche Ceathar · Self-study and reference</footer>
+</body>
+</html>
