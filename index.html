@@ -59,12 +59,12 @@ footer{padding:0 max(3vw,16px) 32px;color:var(--muted);font-size:13px;border-top
 <p>54 invariant characteristics, eight kinds of expression. Explore the published companion collections as they become available.</p>
 <p><a class="action" href="https://github.com/TitanicParker/gamify/blob/main/README.md">Read the project manuscript <span aria-hidden="true">↗</span></a></p>
 <div class="cards">
-<div class="card collection" data-manuscript="fiche-ceathar-54-learning-paragraphs.md"><h3>Learning paragraphs</h3><p>Bridge the coordinate and its distinctive relational characteristic.</p><small class="collection-status" aria-live="polite">Planned · awaiting manuscript</small><a class="link collection-link" href="https://github.com/TitanicParker/gamify/blob/main/fiche-ceathar-54-learning-paragraphs.md" hidden>Read the manuscript <span aria-hidden="true">↗</span></a></div>
-<div class="card collection" data-manuscript="fiche-ceathar-54-riddles.md"><h3>Riddles</h3><p>Discover a characteristic from clues that conceal its identity.</p><small class="collection-status" aria-live="polite">Planned · awaiting manuscript</small><a class="link collection-link" href="https://github.com/TitanicParker/gamify/blob/main/fiche-ceathar-54-riddles.md" hidden>Read the manuscript <span aria-hidden="true">↗</span></a></div>
-<div class="card collection" data-manuscript="fiche-ceathar-54-cartoons.md"><h3>Cartoons</h3><p>Recognise the relationship in an illustrated scene.</p><small class="collection-status" aria-live="polite">Planned · awaiting manuscript</small><a class="link collection-link" href="https://github.com/TitanicParker/gamify/blob/main/fiche-ceathar-54-cartoons.md" hidden>Read the manuscript <span aria-hidden="true">↗</span></a></div>
-<div class="card collection" data-manuscript="fiche-ceathar-54-microstories.md"><h3>Microstories</h3><p>Find the invariant within a tiny narrative.</p><small class="collection-status" aria-live="polite">Planned · awaiting manuscript</small><a class="link collection-link" href="https://github.com/TitanicParker/gamify/blob/main/fiche-ceathar-54-microstories.md" hidden>Read the manuscript <span aria-hidden="true">↗</span></a></div>
-<div class="card collection" data-manuscript="fiche-ceathar-54-everyday-examples.md"><h3>Everyday examples</h3><p>Recognise characteristics in familiar situations.</p><small class="collection-status" aria-live="polite">Planned · awaiting manuscript</small><a class="link collection-link" href="https://github.com/TitanicParker/gamify/blob/main/fiche-ceathar-54-everyday-examples.md" hidden>Read the manuscript <span aria-hidden="true">↗</span></a></div>
-<div class="card collection" data-manuscript="fiche-ceathar-54-philosophical-illustrations.md"><h3>Philosophical illustrations</h3><p>Explore the characteristic through abstract reasoning.</p><small class="collection-status" aria-live="polite">Planned · awaiting manuscript</small><a class="link collection-link" href="https://github.com/TitanicParker/gamify/blob/main/fiche-ceathar-54-philosophical-illustrations.md" hidden>Read the manuscript <span aria-hidden="true">↗</span></a></div>
+<div class="card collection" data-manuscript="fiche-ceathar-54-learning-paragraphs.md" data-available="true"><h3>Learning paragraphs</h3><p>Bridge the coordinate and its distinctive relational characteristic.</p><small class="collection-status">Manuscript available · draft</small><a class="link collection-link" href="https://github.com/TitanicParker/gamify/blob/main/fiche-ceathar-54-learning-paragraphs.md">Read the manuscript <span aria-hidden="true">↗</span></a></div>
+<div class="card collection" data-manuscript="fiche-ceathar-54-riddles.md" data-available="true"><h3>Riddles</h3><p>Discover a characteristic from clues that conceal its identity.</p><small class="collection-status">Manuscript available · draft</small><a class="link collection-link" href="https://github.com/TitanicParker/gamify/blob/main/fiche-ceathar-54-riddles.md">Read the manuscript <span aria-hidden="true">↗</span></a></div>
+<div class="card collection" data-manuscript="fiche-ceathar-54-cartoons.md" data-available="true"><h3>Cartoons</h3><p>Recognise the relationship in an illustrated scene.</p><small class="collection-status">Manuscript available · draft</small><a class="link collection-link" href="https://github.com/TitanicParker/gamify/blob/main/fiche-ceathar-54-cartoons.md">Read the manuscript <span aria-hidden="true">↗</span></a></div>
+<div class="card collection" data-manuscript="fiche-ceathar-54-microstories.md" data-available="true"><h3>Microstories</h3><p>Find the invariant within a tiny narrative.</p><small class="collection-status">Manuscript available · draft</small><a class="link collection-link" href="https://github.com/TitanicParker/gamify/blob/main/fiche-ceathar-54-microstories.md">Read the manuscript <span aria-hidden="true">↗</span></a></div>
+<div class="card collection" data-manuscript="fiche-ceathar-54-everyday-examples.md" data-available="true"><h3>Everyday examples</h3><p>Recognise characteristics in familiar situations.</p><small class="collection-status">Manuscript available · draft</small><a class="link collection-link" href="https://github.com/TitanicParker/gamify/blob/main/fiche-ceathar-54-everyday-examples.md">Read the manuscript <span aria-hidden="true">↗</span></a></div>
+<div class="card collection" data-manuscript="fiche-ceathar-54-philosophical-illustrations.md" data-available="true"><h3>Philosophical illustrations</h3><p>Explore the characteristic through abstract reasoning.</p><small class="collection-status">Manuscript available · draft</small><a class="link collection-link" href="https://github.com/TitanicParker/gamify/blob/main/fiche-ceathar-54-philosophical-illustrations.md">Read the manuscript <span aria-hidden="true">↗</span></a></div>
 <div class="card"><h3>Recognise the 54</h3><p>A cross-representation game: identify the characteristic beneath an unfamiliar poem, picture, story or example.</p><small class="collection-status">Planned · recognition game</small></div>
 </div>
 </section>
@@ -77,21 +77,5 @@ footer{padding:0 max(3vw,16px) 32px;color:var(--muted);font-size:13px;border-top
 </section>
 </main>
 <footer>Fiche Ceathar · Self-study and reference</footer>
-<script>
-/* Optional Markdown collections become navigable automatically when deployed. */
-document.querySelectorAll('[data-manuscript]').forEach(async card => {
-  const file=card.dataset.manuscript;
-  try {
-    const response=await fetch('./'+file,{method:'HEAD',cache:'no-cache'});
-    if (response.ok) {
-      card.dataset.available='true';
-      card.querySelector('.collection-status').textContent='Manuscript available';
-      card.querySelector('.collection-link').hidden=false;
-    }
-  } catch {
-    // Keep an unavailable manuscript non-clickable; existing pages remain usable.
-  }
-});
-</script>
 </body>
 </html>
