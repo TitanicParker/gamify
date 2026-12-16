@@ -39,13 +39,13 @@ The initial target is one canonical reference entry and seven companion represen
 | Representation | Planned count | Purpose | Status |
 | --- | ---: | --- | --- |
 | Canonical entry | 54 | Precision and structural identity | Available |
-| Learning paragraph | 54 | Explain the characteristic and its coordinate | Planned |
+| Learning paragraph | 54 | Explain the characteristic and its coordinate | Draft available |
 | Limerick | 54 | Humour, imagery and memorable recognition | Available; editorial review ongoing |
-| Riddle | 54 | Recover the characteristic from clues | Planned |
-| Cartoon | 54 | Recognise a characteristic through a visual scene | Planned |
-| Microstory | 54 | Recognise a characteristic through a brief narrative | Planned |
-| Everyday example | 54 | Recognise the characteristic in ordinary life | Planned |
-| Philosophical illustration | 54 | Examine the characteristic through abstract reasoning | Planned |
+| Riddle | 54 | Recover the characteristic from clues | Draft available |
+| Cartoon | 54 | Recognise a characteristic through a visual scene | Draft available |
+| Microstory | 54 | Recognise a characteristic through a brief narrative | Draft available |
+| Everyday example | 54 | Recognise the characteristic in ordinary life | Draft available |
+| Philosophical illustration | 54 | Examine the characteristic through abstract reasoning | Draft available |
 | **Initial target** | **432** | **54 characteristics through eight forms** | **In development** |
 
 Dialogues, mathematical structures, diagrams, animations and additional scenarios are possible later extensions. A representation should be added only if it contributes a distinct way of understanding or testing a cell.
@@ -85,7 +85,7 @@ For riddles, keep the clue separate from the answer and explanation so the clue 
 
 ## 4. Collection upload conventions
 
-The learning hub is prepared to discover the following optional Markdown manuscripts. Upload each completed Markdown file to the root of this repository with the exact filename shown. The landing page will check for the file and enable its link when it is present on the deployed site. The Markdown links open GitHub's rendered manuscript view.
+The following six Markdown manuscripts are now present in the repository root and linked directly from the learning hub. Keep the filenames unchanged when revising them. The Markdown links open GitHub's rendered manuscript view. All six are editorial drafts; the cartoon manuscript contains illustration briefs, captions and provisional alt text rather than finished artwork.
 
 | Filename | Collection |
 | --- | --- |
@@ -96,7 +96,7 @@ The learning hub is prepared to discover the following optional Markdown manuscr
 | `fiche-ceathar-54-everyday-examples.md` | Everyday examples |
 | `fiche-ceathar-54-philosophical-illustrations.md` | Philosophical illustrations |
 
-Use UTF-8. Existing limericks have their own interactive HTML page and should remain accessible from the home page. A new manuscript link becoming available signifies that a file is published, not necessarily that every entry is approved.
+Use UTF-8. Existing limericks have their own interactive HTML page and should remain accessible from the home page. A manuscript link signifies that a file is available, not necessarily that every entry is approved.
 
 ## 5. Editorial and conceptual quality checks
 
@@ -163,7 +163,7 @@ The final assessment should include unseen examples, delayed recall, and the abi
 - [ ] Implement the cross-representation recognition game and local progress.
 - [ ] Test recognition, conceptual discrimination and transfer across all six transformations and nine modes.
 
-Suggested next collection: **learning paragraphs**. These will provide explanatory bridges for the later creative collections. Riddles can follow quickly and be used with the existing limericks in the first version of the recognition game.
+All six manuscript drafts are now available. Next: review the draft expressions, produce the cartoon artwork, and convert the reviewed material into a shared expression registry for the recognition game.
 
 ## Guiding principle
 
