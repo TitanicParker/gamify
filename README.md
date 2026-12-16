@@ -159,11 +159,11 @@ The final assessment should include unseen examples, delayed recall, and the abi
 - [ ] Create and review the 54 microstories.
 - [ ] Create and review the 54 philosophical illustrations.
 - [ ] Create and review the 54 cartoons and their captions.
-- [ ] Convert reviewed manuscripts into a shared, machine-readable expression registry.
-- [ ] Implement the cross-representation recognition game and local progress.
+- [x] Convert the initial manuscript drafts into a shared, machine-readable expression registry (editorial review remains open).
+- [x] Implement the initial cross-representation recognition game and browser-local progress.
 - [ ] Test recognition, conceptual discrimination and transfer across all six transformations and nine modes.
 
-All six manuscript drafts are now available. Next: review the draft expressions, produce the cartoon artwork, and convert the reviewed material into a shared expression registry for the recognition game.
+All six manuscript drafts are available, and [Recognise the 54](https://titanicparker.github.io/gamify/recognise-the-54.html) is now implemented. The game uses a validated snapshot of 486 clues (nine clue forms per cell, including the canonical traversal and utterance separately) in [recognise-54-data.json](recognise-54-data.json). It supports multiple-choice, coordinate reconstruction and self-assessed recall. Guided rounds do not count toward mastery; user progress is browser-local. The registry must be regenerated when its source manuscripts are edited. Review draft expressions and produce the cartoon artwork as the next editorial steps.
 
 ## Guiding principle
 
