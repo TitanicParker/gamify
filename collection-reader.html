@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#103e32"><title>Read the Living Collection · Fiche Ceathar</title>
+<style>
+:root{color-scheme:light;--green:#103e32;--paper:#f5f7f3;--ink:#19352c;--muted:#52675c;--line:#d5e0d9;--gold:#ab8a46}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.6 system-ui,-apple-system,Segoe UI,sans-serif}
+header{background:var(--green);color:white;padding:25px max(4vw,16px)}header .wrap,main,footer{max-width:1120px;margin:auto}
+.nav{display:flex;gap:18px;flex-wrap:wrap;font-size:.92rem}.nav a{color:#dce7dc;text-decoration:none}.nav a:hover{text-decoration:underline}h1{font:normal clamp(32px,5vw,52px)/1.12 Georgia,serif;color:#f5e1a8;margin:14px 0 6px}header p{color:#dce7dc;margin:0}
+main{padding:22px max(3vw,12px) 40px}.layout{display:grid;grid-template-columns: minmax(0,1.9fr) minmax(240px,1fr);gap:20px;align-items:start}
+.panel{background:white;border:1px solid var(--line);border-radius:13px;padding:clamp(16px,3vw,28px)}
+h2{font:normal clamp(24px,4vw,38px)/1.15 Georgia,serif;margin:8px 0 12px;color:#174d3d}h3{font-size:1.04rem;margin:16px 0 6px}
+p{margin:0 0 14px}a{color:inherit}button,select{font:inherit;color:var(--ink);border:1px solid #a6b9ad;background:white;border-radius:8px;padding:9px 13px;cursor:pointer}button:hover:not(:disabled),select:hover{background:#e2eee5}button:disabled{opacity:.5;cursor:default}
+button:focus-visible,select:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #c29b44;outline-offset:3px}.primary{background:#174d3d;color:white;border:1px solid #174d3d;border-radius:8px;padding:9px 13px;text-decoration:none;font-weight:650;display:inline-block}.primary:hover{background:#22624f}
+.controls{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.7fr);gap:12px;margin:0 0 18px}.control{display:flex;flex-direction:column;gap:4px;color:var(--muted);font-size:.84rem;font-weight:650}.control select{width:100%;font-size:1rem;font-weight:500;min-width:0}
+.meta{color:var(--muted);font-size:.86rem;display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}.position{font-variant-numeric:tabular-nums}
+.progress{background:#e4eae5;height:6px;border-radius:100px;margin:12px 0 20px;overflow:hidden}.progress>div{height:100%;background:#357c61;width:0%}.pageturn{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:12px 0}
+.pager{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:44px;background:white;border:1px solid #a6b9ad;border-radius:8px;text-decoration:none;font-weight:650;padding:8px 14px}.pager:hover{background:#e2eee5}.pager[aria-disabled=true]{opacity:.5;pointer-events:none}
+.textbody{font:normal clamp(19px,2.4vw,23px)/1.63 Georgia,serif;background:#f4f7f1;border-left:3px solid var(--gold);border-radius:6px;padding:clamp(15px,3vw,25px);white-space:pre-line;margin:20px 0}.canonical{border:1px solid var(--line);border-radius:8px;background:#fcfdfb;padding:12px 16px;margin:16px 0}
+summary{cursor:pointer;font-weight:650;color:#174d3d}.canonical p,.notes p{margin:9px 0}.coordinate{font-size:.88rem;color:var(--muted)}.utterance{font-style:italic;font-weight:600}.notes{border-top:1px solid var(--line);padding-top:10px;margin-top:18px}.notes h3{margin:12px 0 5px}
+.board{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:4px;margin:6px 0 12px}.board a{display:grid;place-items:center;min-height:29px;font-size:.75rem;line-height:1;text-decoration:none;background:#eef3ed;border:1px solid #d5e0d9;border-radius:5px;font-weight:600}.board a:hover{background:#dce8df}.board a[aria-current=page]{color:#fff;background:#174d3d;border-color:#174d3d;outline:2px solid #bca064;outline-offset:1px}
+.side-title{font:normal 24px Georgia,serif;margin:0 0 12px}.family-label{font-size:.77rem;color:var(--muted);font-weight:650}.jump{display:flex;gap:8px;align-items:center;margin-bottom:12px}.jump select{flex:1;min-width:0;width:100%}.small{color:var(--muted);font-size:.82rem;margin-top:12px}.caption{font-size:.93rem;font-style:italic;border-left:2px solid var(--gold);padding-left:12px}.riddle-answer{padding-top:12px;border-top:1px solid var(--line);margin-top:16px}.sectionlinks{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.sectionlinks a{font-size:.85rem;color:#174d3d;font-weight:650}.current-family{font-weight:650}.loading{padding:24px;text-align:center}[hidden]{display:none!important}
+footer{padding:0 16px 28px;color:var(--muted);font-size:.83rem}
+@media(max-width:780px){.layout{grid-template-columns:1fr}.side{grid-row:2}.panel{padding:16px}.controls{gap:7px}.board a{min-height:33px}.textbody{font-size:20px}}@media(max-width:450px){.controls{grid-template-columns:1fr}.pager{padding:8px 10px}.nav{gap:12px}}
+</style></head>
+<body><header><div class="wrap"><nav class="nav" aria-label="Site navigation"><a href="./index.html">← Learning the 54</a><a href="./recognise-the-54.html">Recognise the 54 ↗</a></nav><h1 id="page-title">The Living Collection</h1><p id="subtitle">Read, compare and navigate all 54 invariant characteristics.</p></div></header>
+<main><div id="loading" class="panel loading" role="status">Loading the collection…</div>
+<div class="layout" id="app" hidden>
+<article class="panel" aria-labelledby="cell-title">
+<div class="controls"><label class="control">Collection<select id="collection"></select></label><label class="control">Reading order<select id="order"><option value="family">By transformation</option><option value="mode">By mode</option></select></label></div>
+<div class="meta"><span class="current-family" id="family"></span><span class="position" id="position"></span></div><div class="progress" id="progress" role="progressbar" aria-label="Reading position" aria-valuemin="1" aria-valuemax="54"><div id="bar"></div></div>
+<div class="pageturn"><a class="pager" id="prev" href="#">← Previous</a><a class="pager" id="next" href="#">Next →</a></div>
+<h2 id="cell-title" tabindex="-1"></h2>
+<p id="pairing" class="coordinate"></p>
+<div id="expression" class="textbody"></div><p id="cartoon-caption" class="caption" hidden></p>
+<details id="canonical" class="canonical"><summary>Canonical source and characteristic</summary><div id="canonical-content"></div></details>
+<div id="study-notes" class="notes"><h3>Educational note</h3><p id="explanation"></p><h3>Compare a neighbouring cell</h3><p id="contrast"></p></div>
+<div id="riddle-notes" class="riddle-answer" hidden><details><summary>Reveal explanation and neighbouring distinction</summary><h3>Educational note</h3><p id="riddle-explanation"></p><h3>Compare a neighbouring cell</h3><p id="riddle-contrast"></p></details></div>
+<div class="pageturn"><a class="pager" id="prev-bottom" href="#">← Previous</a><a class="pager" id="next-bottom" href="#">Next →</a></div>
+<div class="sectionlinks"><a href="./recognise-the-54.html">Test your recognition ↗</a><a href="./index.html">Return to the collection hub ↗</a></div>
+</article>
+<aside class="panel side" aria-label="Navigate the 54 cells">
+<h2 class="side-title">The 54 cells</h2><label class="control">Jump to cell<select id="jump"></select></label>
+<div id="board"></div><p class="small">Choose any number to jump directly to that cell. Switch collections to see another expression of the same cell. Use the left and right arrow keys when not interacting with a control.</p>
+<p class="small">The companion expressions are editorial drafts, distinct from canonical source material. Cartoons are illustration briefs, not finished drawings.</p>
+</aside>
+</div></main>
+<footer>Fiche Ceathar · The Living Collection <span aria-hidden="true">·</span> <a href="./fiche-ceathar-54-cells.html">Canonical table</a> <span aria-hidden="true">·</span> <a href="./fiche-ceathar-nine-modes.html">Nine modes</a></footer>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const labels={canonical:'Canonical characteristics',paragraph:'Learning paragraphs',limerick:'The Fifty-Four in Five Lines',riddle:'Riddles',cartoon:'Cartoon manuscripts',story:'Microstories',everyday:'Everyday examples',philosophy:'Philosophical illustrations'};
+const descriptions={canonical:'Read the canonical name, traversal and companion utterance for each cell.',paragraph:'Understand the coordinate and distinctive relational characteristic.',limerick:'Read the fifty-four characteristics in five playful lines.',riddle:'Consider each clue, then reveal its intended canonical identity.',cartoon:'Original single-panel scene briefs and captions, ready for illustration.',story:'Recognise the characteristic through a brief original narrative.',everyday:'Discover the relationship in an ordinary situation.',philosophy:'Examine the characteristic through abstract thought experiments.'};
+const transforms=['Differentiation','Opening','Relating','Repair','Integration','Settlement'];
+const modes=['Anchor','Pivot','Actuation','Configuration','Nexus','Deployment','Independence','Regrounding','Displacement'];
+let cells=[],collection='paragraph',order='family',n=1;
+function pad(x){return String(x).padStart(2,'0')}
+function parse(){const p=new URLSearchParams(location.search),key=p.get('collection'),o=p.get('order'),v=Number(p.get('cell'));collection=Object.hasOwn(labels,key)?key:'paragraph';order=o==='mode'?'mode':'family';n=Number.isInteger(v)&&v>=1&&v<=54?v:1}
+function href(number,key=collection,sort=order){return './collection-reader.html?collection='+encodeURIComponent(key)+'&cell='+pad(number)+'&order='+sort}
+function sequence(){return order==='mode'?modes.flatMap((m,i)=>transforms.map((f,j)=>j*9+i+1)):cells.map(c=>c.n)}
+function change(number,key=collection,sort=order,focus=false){n=number;collection=key;order=sort;history.pushState(null,'',href(n));render();if(focus)$('cell-title').focus({preventScroll:true})}
+function el(tag,text,cls){const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e}
+function wireLink(a,num){a.href=href(num);a.removeAttribute('aria-disabled');a.removeAttribute('tabindex');a.onclick=e=>{if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||e.button!==0)return;e.preventDefault();change(num)}}
+function pager(id,target){const a=$(id);if(target){wireLink(a,target)}else{a.removeAttribute('href');a.setAttribute('aria-disabled','true');a.setAttribute('tabindex','-1');a.onclick=null}}
+function renderBoard(){const board=$('board');board.replaceChildren();let gs=order==='family'?transforms:modes;gs.forEach((g,i)=>{board.append(el('div',g,'family-label'));const row=el('div',undefined,'board');if(order==='mode')row.style.gridTemplateColumns='repeat(6,minmax(0,1fr))';const group=order==='family'?cells.slice(i*9,i*9+9):cells.filter(c=>c.mode===g);group.forEach(c=>{const a=el('a',pad(c.n));wireLink(a,c.n);a.title=c.name;a.setAttribute('aria-label','Cell '+pad(c.n)+' — '+c.name);if(c.n===n)a.setAttribute('aria-current','page');row.append(a)});board.append(row)})}
+function render(){
+const c=cells[n-1],seq=sequence(),index=seq.indexOf(n),riddle=collection==='riddle';
+document.title=labels[collection]+' · Cell '+pad(n)+' · Fiche Ceathar';
+$('page-title').textContent=labels[collection];$('subtitle').textContent=descriptions[collection];$('collection').value=collection;$('order').value=order;$('jump').value=String(n);
+$('family').textContent=c.family+' · '+c.mode;$('family').hidden=riddle;$('position').textContent='Cell '+pad(n)+' · '+(index+1)+' of 54';
+$('bar').style.width=((index+1)/54*100)+'%';$('progress').setAttribute('aria-valuenow',index+1);
+$('cell-title').textContent=riddle?'Riddle '+pad(n):pad(n)+' — '+c.name;$('pairing').textContent=c.coordinate;$('pairing').hidden=riddle;
+$('expression').textContent=collection==='canonical'?c.traversal+'\n\n'+c.utterance:c.clues[collection];
+$('cartoon-caption').hidden=collection!=='cartoon'||!c.caption;$('cartoon-caption').textContent=c.caption||'';
+const canon=$('canonical-content');canon.replaceChildren(el('h3',c.name),el('p',c.family+' '+c.mode+' · '+c.coordinate,'coordinate'),el('p',c.traversal),el('p',c.utterance,'utterance'));
+$('canonical').open=!riddle&&collection!=='canonical';$('canonical').hidden=collection==='canonical';$('study-notes').hidden=riddle;$('riddle-notes').hidden=!riddle;$('explanation').textContent=c.explanation;$('contrast').textContent=c.contrast;$('riddle-explanation').textContent=c.explanation;$('riddle-contrast').textContent=c.contrast;$('riddle-notes').querySelector('details').open=false;
+pager('prev',seq[index-1]);pager('next',seq[index+1]);pager('prev-bottom',seq[index-1]);pager('next-bottom',seq[index+1]);renderBoard();
+}
+async function init(){try{const r=await fetch('./recognise-54-data.json');if(!r.ok)throw Error('Collection registry not available');const d=await r.json();cells=d.cells;if(!Array.isArray(cells)||cells.length!==54||cells.some((c,i)=>c.n!==i+1||Object.keys(labels).filter(k=>k!=='canonical').some(k=>typeof c.clues[k]!=='string')))throw Error('Collection registry incomplete');parse();
+for(const [k,v] of Object.entries(labels))$('collection').append(new Option(v,k));
+for(const c of cells)$('jump').append(new Option(pad(c.n)+' · '+c.name,String(c.n)));
+$('collection').onchange=()=>change(n,$('collection').value);
+$('order').onchange=()=>change(n,collection,$('order').value);
+$('jump').onchange=()=>change(Number($('jump').value));
+window.addEventListener('popstate',()=>{parse();render()});
+document.addEventListener('keydown',e=>{if(e.ctrlKey||e.metaKey||e.altKey||e.shiftKey||/^(INPUT|SELECT|TEXTAREA|BUTTON|A|SUMMARY)$/.test(e.target.tagName)||e.target.isContentEditable)return;const seq=sequence(),i=seq.indexOf(n),num=e.key==='ArrowLeft'?seq[i-1]:e.key==='ArrowRight'?seq[i+1]:null;if(num){e.preventDefault();change(num)}});
+$('loading').hidden=true;$('app').hidden=false;render();
+}catch(e){$('loading').textContent='Unable to load the collection. '+e.message+' Please refresh after GitHub Pages finishes publishing.'}}
+init();
+</script></body></html>
